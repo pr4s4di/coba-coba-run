@@ -39,7 +39,7 @@ export default function AdminLoginPage() {
   }
 
   const inputCls =
-    "w-full rounded border-2 border-carbon bg-white px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-volt";
+    "w-full rounded border-2 border-carbon bg-white px-3 py-2 text-sm text-carbon placeholder:text-muted focus:outline-none focus:ring-2 focus:ring-volt";
 
   return (
     <main className="flex min-h-screen items-center justify-center bg-carbon px-4 py-12 text-paper">
