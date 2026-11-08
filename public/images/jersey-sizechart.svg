@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-labelledby="title">
+  <title id="title">Tabel Ukuran Jersey (cm)</title>
+  <rect width="640" height="360" fill="#f8f9fa"/>
+  <text x="32" y="44" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="#0b0c10">UKURAN JERSEY (cm)</text>
+  <text x="32" y="64" font-family="Arial, sans-serif" font-size="13" fill="#1f2833">Ukur lingkar dada pada bagian terlebar, dan panjang dari bahu.</text>
+
+  <!-- header row -->
+  <rect x="32" y="88" width="90" height="44" fill="#0b0c10"/>
+  <rect x="122" y="88" width="90" height="44" fill="#1f2833"/>
+  <rect x="212" y="88" width="90" height="44" fill="#1f2833"/>
+  <rect x="302" y="88" width="90" height="44" fill="#1f2833"/>
+  <rect x="392" y="88" width="90" height="44" fill="#1f2833"/>
+  <rect x="482" y="88" width="126" height="44" fill="#1f2833"/>
+  <text x="77" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#ccff00">UKURAN</text>
+  <text x="167" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#ffffff">XS</text>
+  <text x="257" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#ffffff">S</text>
+  <text x="347" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#ffffff">M</text>
+  <text x="437" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#ffffff">L</text>
+  <text x="545" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#ffffff">XL</text>
+
+  <!-- row 1: chest -->
+  <rect x="32" y="132" width="90" height="52" fill="#e6e9ee"/>
+  <rect x="122" y="132" width="90" height="52" fill="#ffffff"/>
+  <rect x="212" y="132" width="90" height="52" fill="#e6e9ee"/>
+  <rect x="302" y="132" width="90" height="52" fill="#ffffff"/>
+  <rect x="392" y="132" width="90" height="52" fill="#e6e9ee"/>
+  <rect x="482" y="132" width="126" height="52" fill="#ccff00"/>
+  <text x="77" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="14" fill="#0b0c10">LEBAR DADA</text>
+  <text x="167" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#0b0c10">44</text>
+  <text x="257" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#0b0c10">47</text>
+  <text x="347" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#0b0c10">50</text>
+  <text x="437" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#0b0c10">53</text>
+  <text x="545" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#0b0c10">56</text>
+  <text x="545" y="179" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#1f2833">cm</text>
+
+  <!-- row 2: length -->
+  <rect x="32" y="184" width="90" height="52" fill="#e6e9ee"/>
+  <rect x="122" y="184" width="90" height="52" fill="#ffffff"/>
+  <rect x="212" y="184" width="90" height="52" fill="#e6e9ee"/>
+  <rect x="302" y="184" width="90" height="52" fill="#ffffff"/>
+  <rect x="392" y="184" width="90" height="52" fill="#e6e9ee"/>
+  <rect x="482" y="184" width="126" height="52" fill="#ccff00"/>
+  <text x="77" y="212" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="14" fill="#0b0c10">PANJANG</text>
+  <text x="167" y="214" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#0b0c10">62</text>
+  <text x="257" y="214" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#0b0c10">65</text>
+  <text x="347" y="214" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#0b0c10">68</text>
+  <text x="437" y="214" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#0b0c10">71</text>
+  <text x="545" y="214" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#0b0c10">74</text>
+  <text x="545" y="231" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#1f2833">cm</text>
+
+  <!-- note -->
+  <text x="32" y="282" font-family="Arial, sans-serif" font-size="13" fill="#1f2833">Catatan: ukuran XXL tersedia terbatas pada saat Race Pack Collection.</text>
+  <text x="32" y="304" font-family="Arial, sans-serif" font-size="13" fill="#1f2833">Pilih ukuran dengan sedikit kelonggaran untuk nyaman berlari.</text>
+</svg>

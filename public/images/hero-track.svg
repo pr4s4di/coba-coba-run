@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-labelledby="t">
+  <title id="t">Lintasan lari editorial</title>
+  <rect width="1200" height="620" fill="#0b0c10"/>
+
+  <!-- diagonal track lanes, clipped -->
+  <g clip-path="url(#c)">
+    <polygon points="-100,0 380,0 180,620 -100,620" fill="#1f2833"/>
+    <polygon points="380,0 700,0 500,620 180,620" fill="#0b0c10"/>
+    <polygon points="700,0 980,0 780,620 500,620" fill="#1f2833"/>
+    <polygon points="980,0 1320,0 1120,620 780,620" fill="#0b0c10"/>
+
+    <!-- volt accent lane -->
+    <polygon points="-100,470 60,470 -140,620 -100,620" fill="#ccff00"/>
+  </g>
+  <defs>
+    <clipPath id="c">
+      <rect width="1200" height="620"/>
+    </clipPath>
+  </defs>
+
+  <!-- finish line checker on the right -->
+  <g>
+    <rect x="960" y="0" width="60" height="620"/>
+    <g fill="none" stroke="#f8f9fa" stroke-width="6">
+      <path d="M960 0 L1020 60 M960 120 L1020 180 M960 240 L1020 300 M960 360 L1020 420 M960 480 L1020 540"/>
+      <path d="M960 60 L1020 120 M960 180 L1020 240 M960 300 L1020 360 M960 420 L1020 480 M960 540 L1020 600"/>
+    </g>
+  </g>
+
+  <!-- date stamp -->
+  <g transform="rotate(-9 180 120)">
+    <rect x="36" y="70" width="300" height="96" fill="none" stroke="#ccff00" stroke-width="3"/>
+    <text x="56" y="116" font-family="Arial, sans-serif" font-weight="700" font-size="34" fill="#ccff00" letter-spacing="2">25.09.2026</text>
+    <text x="58" y="146" font-family="Arial, sans-serif" font-size="16" fill="#f8f9fa" letter-spacing="4">JAKARTA · GBK</text>
+  </g>
+
+  <!-- route hints -->
+  <text x="60" y="520" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#f8f9fa">5K · 10K · HALF MARATHON · FULL MARATHON</text>
+  <text x="60" y="550" font-family="Arial, sans-serif" font-size="15" fill="#8a93a6">Start &amp; finish: GBK Plaza Timur</text>
+</svg>

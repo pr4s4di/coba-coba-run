@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f8f9fa;
+  --foreground: #0b0c10;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: #ccff00;
+  color: #0b0c10;
+}
+
+/* Focus visibility: WCAG AA visible ring on every interactive element. */
+:focus-visible {
+  outline: 2px solid #0b0c10;
+  outline-offset: 2px;
+}
+.dark :focus-visible {
+  outline-color: #ccff00;
+}
+
+/* Skeleton loading shimmer. */
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background: #e6e9ee;
+  border-radius: 6px;
+}
+.skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.7), transparent);
+  animation: shimmer 1.4s infinite;
+}
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton::after {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Tabular numerals for timing displays. */
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
